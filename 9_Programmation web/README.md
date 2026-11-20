@@ -1,0 +1,1 @@
+Durant ce cours, nous avons vus comment faire de la programmation web et les interfaces web avec du code. Pour la seconde partie du cours, moi et mes collègues nous avons travailler sur notre projet de fin de session, nous avons commencer à faire des premiers prototypes de nos Eywa pour ainsi déterminer a taille de ceux-ci et leurs fonctionnements techniques avec les pompes. 
